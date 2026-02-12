@@ -47,7 +47,7 @@ export const conocimientos = [
   },
   {
     titulo: 'Backend',
-    items: ['APIs REST', 'Autenticación', 'Arquitectura por capas', 'Testing'],
+    items: ['APIs REST', 'Autenticación', 'Arquitectura por capas', 'Testing','Microservicios'],
   },
   {
     titulo: 'DevOps',

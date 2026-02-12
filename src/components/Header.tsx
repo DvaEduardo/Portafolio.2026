@@ -16,10 +16,9 @@ type Contacto = {
 type Props = {
   hero: Hero;
   contacto: Contacto;
-  tecnologias: string[];
 };
 
-function Header({ hero, contacto, tecnologias }: Props) {
+function Header({ hero, contacto }: Props) {
   return (
     <header className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-6 pb-20 pt-16">
       <div className="flex flex-wrap items-center justify-between gap-6">
@@ -54,20 +53,6 @@ function Header({ hero, contacto, tecnologias }: Props) {
             </div>
           </div>
         </div>
-      </div>
-
-      <div
-        className="flex flex-wrap gap-3 text-sm font-medium text-slate-700"
-        data-aos="fade-up"
-      >
-        {tecnologias.map((tech) => (
-          <span
-            key={tech}
-            className="rounded-full border border-slate-200 bg-white/70 px-4 py-2 shadow-sm"
-          >
-            {tech}
-          </span>
-        ))}
       </div>
     </header>
   );
